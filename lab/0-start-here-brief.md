@@ -23,7 +23,7 @@ For each prompt, follow these steps:
 
 1. **Write** your prompt.
 2. **Run** it in a new chat inside your Claude Project.
-3. **Copy the same prompt** into the review website and press **Submit for review**. Paste only the prompt there, not Claude's answer.
+3. **Paste the prompt, and Claude's answer below it,** into the same box on the review website, and press **Submit for review**.
 4. **Copy the same prompt and Claude's answer** into your Google Doc, and note whether the answer got better.
 
 Your facilitator's feedback appears on the website. If you improve a prompt, run it again, press **Submit again**, and update your Google Doc.

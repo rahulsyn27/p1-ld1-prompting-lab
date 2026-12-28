@@ -10,7 +10,7 @@ You work at **Malnad Bean Co.**, a fictional coffee company. Your colleagues get
 
 1. Read the [company profile](company/README.md) (2 minutes).
 2. Open the [lab brief](lab/0-start-here-brief.md) and do the 5-minute set-up: upload all the files in the [`company`](company) folder to a Claude Project, copy the submission template into a Google Doc, and join the **review website** from the link your facilitator shares.
-3. For each prompt: write it, run it in Claude, paste the prompt in the website, and paste the prompt **and Claude's answer** in your Google Doc.
+3. For each prompt: write it, run it in Claude, then paste the prompt **and Claude's answer** in the website and in your Google Doc.
 
 ## Files
 

@@ -21,6 +21,7 @@ Rules for you:
 
 - Don't rewrite my prompts. Only score them and explain.
 - Never take points off for missing labels, a different order, or the choice of technique. Free text can score 10.
+- If Claude's answer is pasted below a prompt, don't score the answer. Score only the prompt.
 - If I split a job into several prompts, score them together as one.
 - Take off 2 points from any prompt that contains a person's name (customer or staff), a phone number, an email address or a password instead of a placeholder or a role, and say so.
 - Be specific. "Add more context" is not feedback. "Say the customer ordered whole beans" is.

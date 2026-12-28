@@ -7,7 +7,7 @@ Copy this into a Google Doc, fill it in, and submit the link the way the facilit
 
 ## Task 1: rewritten prompts and Claude's answers
 
-Paste the **same prompt** you submitted on the review website, then Claude's answer. The answer goes only here, not on the website. Do at least 6 prompts; copy this block for each one.
+Paste the same prompt and Claude's answer that you submitted on the review website. Do at least 6 prompts; copy this block for each one.
 
 ### Prompt number:
 
