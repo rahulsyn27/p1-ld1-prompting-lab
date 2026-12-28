@@ -1,6 +1,12 @@
 # Task 1: 10 broken prompts
 
-Each colleague wrote a prompt and got a weak answer. Rewrite each one using **Task → Context → Input → Constraints → Output → Check**.
+Each colleague wrote a prompt and got a weak answer. Rewrite each one so that it fixes what went wrong.
+
+**Use any prompting technique you like.** You can mix them, and use different ones for different prompts. The two patterns below are good general habits, not rules. You're judged on whether the prompt works, not on which pattern or labels you used.
+
+## Two good starting points
+
+**Task → Context → Input → Constraints → Output → Check**
 
 | Part | Ask yourself |
 |---|---|
@@ -10,6 +16,30 @@ Each colleague wrote a prompt and got a weak answer. Rewrite each one using **Ta
 | Constraints | Length, tone, language, what to avoid, what not to invent. |
 | Output | The exact format: table, bullets, email with subject line, word limit. |
 | Check | How Claude should check itself, or what it should flag for you to verify. |
+
+**RCTCF: Role → Context → Task → Constraints → Format**
+
+| Part | Ask yourself |
+|---|---|
+| Role | Who should Claude act as? Be specific: "a patient Google Sheets tutor", not "an expert". |
+| Context | Who is it for, and why? What are the facts? |
+| Task | What exactly should Claude do? |
+| Constraints | Length, tone, what to avoid, what not to invent. |
+| Format | The exact shape of the answer. |
+
+RCTCF has no separate place for your material or for checking, so add those lines when the prompt needs them.
+
+## Other techniques you can use
+
+| Technique | What you do | Helps when |
+|---|---|---|
+| Few-shot | Show 1 to 3 examples of what you want | A tone or format is hard to describe |
+| Step by step (chain of thought) | Ask Claude to work through the steps before it answers | There are numbers or several causes to work out |
+| Prompt chaining | Split the job into 2 or 3 prompts, and check each answer before the next | The job is long, or one mistake would spoil the rest |
+| Self-critique | Ask Claude to check its draft against your rules, then fix it | The answer goes to a customer or an investor |
+| Ask me first | Ask Claude to question you before it starts | You're not sure what information is missing |
+
+If you use prompt chaining, write all the prompts in one box as "Prompt A", "Prompt B" and so on.
 
 ---
 

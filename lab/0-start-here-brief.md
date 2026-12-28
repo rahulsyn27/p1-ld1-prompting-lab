@@ -8,7 +8,7 @@ Write your Task 1 rewrites on the **review website** (the facilitator shares the
 
 Open [`task-1a-broken-prompts.md`](task-1a-broken-prompts.md). Rewrite **at least 6** of the 10 prompts (all 10 if you have time). For each one:
 
-1. Rewrite it using **Task → Context → Input → Constraints → Output → Check**.
+1. Rewrite it with any prompting technique you like. If you're not sure where to start, use **Task → Context → Input → Constraints → Output → Check** or **RCTCF** (Role, Context, Task, Constraints, Format). Both are explained in [`task-1a-broken-prompts.md`](task-1a-broken-prompts.md), with other techniques to try.
 2. Where the prompt needs real data, use a placeholder like `[PASTE EMAIL HERE]` or `[DATE]`. Don't invent details the situation doesn't give.
 3. Never put names or phone numbers into a prompt. Use `[CUSTOMER_1]` for customers, and a role ("the Head of Finance") for staff: the AI use policy treats staff names as Amber too (only the team heads in the company profile are an exception), and a role keeps the prompt reusable.
 
