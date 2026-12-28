@@ -26,4 +26,4 @@ All names, numbers and keys below are made up.
 | 14 | "Card 4111 1111 1111 1111, expiry 08/28. The customer asked us to charge it again." | Write the steps to retry the payment |
 | 15 | 30 support tickets, each with the customer's first name and complaint text | Group the complaints into themes |
 
-For each snippet, write the colour, the policy rule that decides it, and (for Amber) the redacted text you would paste.
+We discuss these together in class. For each snippet, be ready to say the colour, the policy rule that decides it, and (for Amber) the redacted text you would paste.
