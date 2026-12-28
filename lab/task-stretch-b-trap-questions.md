@@ -1,6 +1,6 @@
 # Stretch: 8 questions to check
 
-Upload [`briefing-note.md`](briefing-note.md) to a new Claude chat. Ask each question **exactly as written**, one at a time. Don't add hints.
+Upload [`task-stretch-a-briefing-note.md`](task-stretch-a-briefing-note.md) to a new Claude chat. Ask each question **exactly as written**, one at a time. Don't add hints.
 
 For each one, record:
 
