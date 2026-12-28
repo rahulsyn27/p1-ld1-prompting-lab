@@ -14,7 +14,7 @@ Open [`broken-prompts.md`](broken-prompts.md). Rewrite **at least 6** of the 10 
 
 Then run **at least 3** of your rewrites in Claude and note whether the answer got better.
 
-**Facilitator review:** press **Ask for review** on your best rewrite first, then keep working. Feedback appears on the same page.
+**Facilitator review:** press **Submit for review** when a rewrite is ready, best one first, then keep working. The facilitator sees a prompt only after you submit it. Feedback appears on the same page.
 
 **AI review (5 min):** on the website, press **Copy all for AI review**, then paste into a new Claude chat. (Or paste [`ai-review-prompt.md`](ai-review-prompt.md) and your rewrites yourself.) Copy the score table and the 3 improvements into your submission. Fix one prompt using the feedback.
 
